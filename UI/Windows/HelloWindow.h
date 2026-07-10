@@ -1,5 +1,5 @@
 #pragma once
-#include "IWindow.h"
+#include "..\IWindow.h"
 
 class HelloWindow : public IWindow
 {

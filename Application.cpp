@@ -1,7 +1,7 @@
 #include "ImGui\imgui.h"
 #include "Application.h"
-#include "WindowManager.h"
-#include "HelloWindow.h"
+#include "UI\WindowManager.h"
+#include "UI\Windows\HelloWindow.h"
 
 namespace Application
 {

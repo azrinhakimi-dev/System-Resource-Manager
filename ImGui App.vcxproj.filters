@@ -51,8 +51,8 @@
     <ClCompile Include="Application.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="HelloWindow.cpp">
-      <Filter>Source Files\UI\Windows</Filter>
+    <ClCompile Include="UI\Windows\HelloWindow.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -83,14 +83,14 @@
     <ClInclude Include="Application.h">
       <Filter>Source Files</Filter>
     </ClInclude>
-    <ClInclude Include="IWindow.h">
+    <ClInclude Include="UI\IWindow.h">
       <Filter>Source Files\UI</Filter>
     </ClInclude>
-    <ClInclude Include="HelloWindow.h">
-      <Filter>Source Files\UI\Windows</Filter>
-    </ClInclude>
-    <ClInclude Include="WindowManager.h">
+    <ClInclude Include="UI\WindowManager.h">
       <Filter>Source Files\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\Windows\HelloWindow.h">
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
